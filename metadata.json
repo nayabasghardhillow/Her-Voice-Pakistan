@@ -1,0 +1,10 @@
+{
+  "name": "HerVoicePakistan",
+  "description": "Empowering women in Pakistan with knowledge of their rights, access to helplines, secure legal chat, and an emergency panic button.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
